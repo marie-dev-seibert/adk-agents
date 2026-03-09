@@ -14,6 +14,9 @@ build/
 venv/
 env/
 
+# uv
+uv.lock
+
 # Environment variables
 .env
 
@@ -26,8 +29,9 @@ env/
 # macOS
 .DS_Store
 
-# Output
+# Output (local image generation results)
 output/
+agents/*/output/
 
 # Pytest
 .pytest_cache/
